@@ -1,0 +1,67 @@
+{
+  "name": "nio-fsd-mileage-gear",
+  "version": "1.0.0",
+  "description": "Monitor FSD mileage, reverse stats, and auto-gear conditions for NIO/Tesla vehicles. Records total distance, last 5 trips, and gear shift logic.",
+  "author": "EV Open CAN Tools Community",
+  "homepage": "https://github.com/teslee-ly/ev-open-can-tools",
+  "license": "MIT",
+  "tags": ["fsd", "mileage", "gear", "nio", "tesla", "monitor"],
+  "rules": [
+    {
+      "id": 693,
+      "name": "DAS_status",
+      "mux": -1,
+      "ops": [
+        {
+          "type": "set_bit",
+          "bit": 0,
+          "val": 0
+        }
+      ],
+      "send": false,
+      "comment": "Monitor Autopilot State (FSD Active = 6)"
+    },
+    {
+      "id": 280,
+      "name": "DI_speed",
+      "mux": -1,
+      "ops": [
+        {
+          "type": "set_bit",
+          "bit": 0,
+          "val": 0
+        }
+      ],
+      "send": false,
+      "comment": "Monitor Vehicle Speed for mileage calculation"
+    },
+    {
+      "id": 264,
+      "name": "DIR_gear",
+      "mux": -1,
+      "ops": [
+        {
+          "type": "set_bit",
+          "bit": 0,
+          "val": 0
+        }
+      ],
+      "send": false,
+      "comment": "Monitor Gear Position (Reverse = 1, Drive = 2)"
+    },
+    {
+      "id": 1513,
+      "name": "Brake_Steering",
+      "mux": -1,
+      "ops": [
+        {
+          "type": "set_bit",
+          "bit": 0,
+          "val": 0
+        }
+      ],
+      "send": false,
+      "comment": "Monitor Brake Pedal and Steering Angle for Auto-Gear logic"
+    }
+  ]
+}
