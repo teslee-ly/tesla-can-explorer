@@ -1,20 +1,45 @@
 ```
-# Logs and temporary data files
+# Executable/binary files
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
 *.log
 *.tmp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Cache and temporary directories
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# System files
+.DS_Store
+Thumbs.db
 
-# Compressed archives
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -33,32 +58,4 @@ __pycache__/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# IDE specific files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build outputs
-build/
-dist/
-target/
-
-# Python virtual environments
-venv/
-.venv/
 ```
